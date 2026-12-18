@@ -1,0 +1,11 @@
+INTEGRATION RESULT: 10/10 passed
+PASS  I1 drawdown hard breach triggers close-all + lock :: breaches=20 locks=20 final=4947.56 dd=1.05%
+PASS  I1 no EA position remains after close-all :: max_pos=0
+PASS  I2 daily-loss breach triggers close-all + lock :: breaches=20 locks=20 daily_cap=0.3
+PASS  I2 trading resumes after next-day release :: trades=20 final=4256.45
+PASS  I3 level cap enforced :: max journal level=2 (cap=2) rows=14
+PASS  I3 no duplicate basket on same side :: violations=[]
+PASS  I3 max positions within cap :: max_pos=2
+PASS  I4 spread filter blocks entries :: trades=0
+PASS  I5 news window blocks entries :: trades=0 newsblocks=225240
+PASS  I6 margin floor respected (>=200%) :: min_margin=0% trades=0 max_pos=0

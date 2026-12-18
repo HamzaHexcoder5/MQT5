@@ -1,0 +1,8 @@
+DATA AUDIT 2026.12.04 23:59:59
+XAUUSD : selected=yes
+  digits=2 point=0.010000 spread=0 contract=100.0 minlot=0.01 step=0.01 maxlot=100.0
+  tickvalue=1.00000 swap_long=-12.600 swap_short=-4.600 swap_mode=1 trade_mode=4
+  D1 2021-2026: n=1530 first=2021.01.04 last=2026.12.04
+  M1 2021-01: n=-1
+  M1 2024-01: n=-1 first=na last=na
+  ticks 2021-01-04: n=-1

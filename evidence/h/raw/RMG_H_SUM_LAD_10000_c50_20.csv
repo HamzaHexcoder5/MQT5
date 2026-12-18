@@ -1,0 +1,2 @@
+tag,symbol,scale,deposit,net_money,net_pct,dd_pct,trades,wins,losses,win_rate,avg_win,avg_loss,pf,spread_cost,idle_pct,max_lots,max_pos,breaches,lock_events,worst_basket,max_safe_levels,worst_case_cfg_pct,growth,feasible
+LAD_10000_c50_20,EURUSD_RMG,1,10000.0,-1020.61,-10.21,15.83,73,52,16,76.5,51.87,221.0,0.73,196.7,0.0,2.44,9,0,0,-675.58,64,19.74,yes,yes

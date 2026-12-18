@@ -1,0 +1,2 @@
+tag,symbol,scale,deposit,net_money,net_pct,dd_pct,trades,wins,losses,win_rate,avg_win,avg_loss,pf,spread_cost,idle_pct,max_lots,max_pos,breaches,lock_events,worst_basket,max_safe_levels,worst_case_cfg_pct,growth,feasible
+F_200_agg_20,EURUSD_RMG,1,200.0,-4.43,-2.21,4.68,21,12,9,57.1,1.93,3.06,0.84,2.5,60.6,0.06,5,3,0,-7.71,1,78.75,no,no

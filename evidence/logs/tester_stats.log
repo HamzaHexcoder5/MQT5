@@ -1,0 +1,7 @@
+LS	0	21:14:33.873	Core 1	final balance 10316.81 USD
+NJ	0	21:14:33.873	Core 1	2026.12.02 23:59:59   [RMG][STATS] deposit=10000.00 profit=316.81 grossProfit=2169.48 grossLoss=-1852.67
+IH	0	21:14:33.873	Core 1	2026.12.02 23:59:59   [RMG][STATS] maxTradeProfit=9.64 maxTradeLoss=-6.07 balanceDD=40.45 balanceDDPct=0.39
+OI	0	21:14:33.873	Core 1	2026.12.02 23:59:59   [RMG][STATS] equityDD=38.90 equityDDPct=0.38 payoff=0.32 profitFactor=1.17
+NH	0	21:14:33.873	Core 1	2026.12.02 23:59:59   [RMG][STATS] recovery=8.14 sharpe=3.42 trades=978 wins=669 losses=309 longs=473 shorts=505
+EG	0	21:14:33.873	Core 1	2026.12.02 23:59:59   [RMG][STATS] maxPositions=6 maxLots=0.06 ownMaxDD=0.38 maxSpread=250 breaches=0 basketTP=334 basketSL=0 orders=978 failed=0
+NH	0	21:14:33.873	Core 1	EURUSD,H1: 1363759 ticks, 5729 bars generated. Environment synchronized in 0:00:00.291. Test passed in 0:01:52.623 (including ticks preprocessing 0:00:00.140).

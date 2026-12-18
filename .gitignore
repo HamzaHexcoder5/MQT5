@@ -1,0 +1,31 @@
+# --- MetaTrader 5 runtime / bulky re-derivable artifacts -------------------
+# Terminal binaries and runtime state (install MT5 from your broker instead)
+MT5H/
+*.exe
+*.dll
+
+# Market data that is re-derivable from a broker feed
+XAU_M1.csv
+*.hcc
+*.tkc
+*.hcs
+*.hc
+
+# Raw Strategy Tester journals (hundreds of MB) and transient exports
+tester_journal_utf16.log
+*/Tester/logs/*
+*/Tester/Agent-*/*
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- OS / editor ----------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,1 @@
+A_r1: trades=147 final=53.64 maxdd=10.19

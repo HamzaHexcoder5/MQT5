@@ -1,0 +1,1 @@
+B_r1: trades=27 final=47.23 maxdd=10.09

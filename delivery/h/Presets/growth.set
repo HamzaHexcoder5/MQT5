@@ -1,0 +1,79 @@
+; ==================================================================
+; RMG PRESET — GROWTH (REQUIRES CLIENT SIGN-OFF)
+; Risk limits are ABOVE the signed checklist (DD 12% vs 5%,
+; daily 4% vs 2%). Not the default. Loading this preset sets the
+; acknowledgement input so the EA will start; the dashboard shows a
+; red "GROWTH PROFILE" banner for as long as this profile is active.
+; ==================================================================
+InpPreset=3
+InpAccountScale=0
+InpFeasibilityMode=0
+InpReportTag=Growth
+InpWriteJournal=true
+InpEnableTrading=true
+InpMagic=731910
+InpTradeComment=RMG-Growth
+InpVerboseLog=false
+InpMaxSpreadPoints=40
+InpSlippagePoints=12
+InpUseSessionFilter=false
+InpSessionStartHour=0
+InpSessionEndHour=24
+InpDirection=0
+InpStepMode=0
+InpStepPoints=150
+InpATRTimeframe=16385
+InpATRPeriod=14
+InpATRMultiplier=1.5
+InpMaxLevelsPerSide=6
+InpMaxPositionsPerSide=0
+InpOneSideAtATime=false
+InpEntryMode=0
+InpEntryCooldownSec=20
+InpAddCooldownSec=3
+InpLotMode=4
+InpFixedLot=0.01
+InpRiskPercent=0.5
+InpLotMultiplier=1.5
+InpMaxLotMultiplier=4.0
+InpMaxLotPerOrder=0.20
+InpMaxTotalLots=2.0
+InpUseTrendFilter=false
+InpTrendMAPeriod=200
+InpTpMode=0
+InpBasketTPPoints=250
+InpBasketTPMoney=0.0
+InpTPPointsPerTrade=0
+InpSlMode=0
+InpSlPointsPerTrade=800
+InpBasketSlPoints=1200
+InpUseBreakEven=false
+InpBreakEvenTrigger=200
+InpBreakEvenOffset=10
+InpUseTrailing=true
+InpTrailingStart=200
+InpTrailingDistance=100
+InpTrailingStep=20
+InpMaxDrawdownPct=12.0
+InpDailyLossPct=4.0
+InpMinMarginLevelPct=200.0
+InpHardCloseOnBreach=true
+InpCautionSharePct=50.0
+InpWarningSharePct=80.0
+InpRiskLockMode=0
+InpReanchorPeakOnClose=false
+InpUseEquityScaling=true
+InpEquityScaleStepPct=25.0
+InpRiskPerBasketPct=2.0
+InpProfitLockTriggerPct=20.0
+InpRiskShareAfterLockPct=50.0
+InpUsePullbackEntry=false
+InpPullbackMAPeriod=20
+InpUseVolRegime=false
+InpMinATRPoints=0
+InpMaxATRPoints=0
+InpUseSpreadATRRatio=false
+InpMaxSpreadATRRatio=0.15
+InpGrowthProfileAck=true
+InpShowPanel=true
+InpPanelCorner=0

@@ -1,0 +1,1 @@
+C_r1: trades=98 final=47.60 maxdd=10.05

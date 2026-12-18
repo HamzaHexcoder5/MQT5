@@ -1,0 +1,12 @@
+start
+created=yes err=4301
+file=ok err=5308
+lines=84630
+parsed=84630 bad=0
+copied=84630 err=5308 first=2026.09.13 23:00 last=2026.12.04 14:04
+start
+created=yes err=4301
+file=ok err=5308
+lines=84630
+parsed=84630 bad=0
+copied=84630 err=5308 first=2026.09.13 23:00 last=2026.12.04 14:04

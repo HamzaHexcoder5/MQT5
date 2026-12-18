@@ -1,0 +1,2 @@
+tag,symbol,scale,deposit,net_money,net_pct,dd_pct,trades,wins,losses,win_rate,avg_win,avg_loss,pf,spread_cost,idle_pct,max_lots,max_pos,breaches,lock_events,worst_basket,max_safe_levels,worst_case_cfg_pct,growth,feasible
+WF_5_OOS,EURUSD_RMG,1,1000.00,-12.44,-1.24,4.29,57,36,18,66.7,2.77,6.00,0.89,5.70,0.3,0.05,5,0,0,-10.40,4,3.90,no,yes

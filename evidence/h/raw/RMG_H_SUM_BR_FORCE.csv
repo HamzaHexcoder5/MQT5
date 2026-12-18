@@ -1,0 +1,2 @@
+tag,symbol,scale,deposit,net_money,net_pct,dd_pct,trades,wins,losses,win_rate,avg_win,avg_loss,pf,spread_cost,idle_pct,max_lots,max_pos,breaches,lock_events,worst_basket,max_safe_levels,worst_case_cfg_pct,growth,feasible
+BR_FORCE,EURUSD_RMG,1,1000.0,-2.65,-0.26,0.51,4,2,2,50.0,2.62,3.94,0.66,0.4,94.7,0.03,3,38,0,-7.37,0,5.0,no,no

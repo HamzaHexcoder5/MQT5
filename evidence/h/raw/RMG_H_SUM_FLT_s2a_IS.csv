@@ -1,0 +1,2 @@
+tag,symbol,scale,deposit,net_money,net_pct,dd_pct,trades,wins,losses,win_rate,avg_win,avg_loss,pf,spread_cost,idle_pct,max_lots,max_pos,breaches,lock_events,worst_basket,max_safe_levels,worst_case_cfg_pct,growth,feasible
+FLT_s2a_IS,EURUSD_RMG,1,1000.0,-12.7,-1.27,2.79,41,23,14,62.2,3.2,6.0,0.85,4.1,0.0,0.06,6,0,0,-11.46,5,5.0,no,yes

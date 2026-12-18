@@ -1,0 +1,22 @@
+# Normalise line endings; keep binaries binary.
+* text=auto eol=lf
+
+*.mq5 text
+*.mqh text
+*.set text
+*.ini text
+*.csv text
+*.md  text
+*.py  text
+*.ps1 text
+*.sh  text
+
+*.png binary
+*.jpg binary
+*.bmp binary
+*.ico binary
+*.mp4 binary
+*.wav binary
+*.ex5 binary
+*.zip binary
+*.glb binary
